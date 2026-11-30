@@ -56,7 +56,7 @@ const developer = {
 
 </div>
 
-<!-- ══════════════════════ GITHUB STATS ══════════════════════ -->
+<!--
 <h2 align="center">📊 By the numbers</h2>
 
 <div align="center">
@@ -74,7 +74,6 @@ const developer = {
 
 </div>
 
-<!-- ═════════════════════════ TROPHIES ═════════════════════════ -->
 <h2 align="center">🏆 Trophy case</h2>
 
 <div align="center">
@@ -82,17 +81,7 @@ const developer = {
 <img src="https://github-profile-trophy.vercel.app/?username=saint-broseph&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies" />
 
 </div>
-
-<!-- ═══════════════════════ SNAKE (needs snake.yml) ═══════════════════════ -->
-<h2 align="center">🐍 Contribution snake</h2>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saint-broseph/saint-broseph/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saint-broseph/saint-broseph/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/saint-broseph/saint-broseph/output/github-snake.svg" width="100%" />
-  </picture>
-</div>
+-->
 
 <!-- ═════════════════════════ FOOTER ═════════════════════════ -->
 <div align="center">
